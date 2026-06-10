@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Minimalista</title>
+    <!-- Importamos la fuente 'Inter' para un look muy moderno -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Enlace a los estilos -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <main class="login-wrapper">
+        <div class="login-card">
+
+            <div class="login-header">
+                <h2>Bienvenido</h2>
+                <p>Ingresa tu número de identificación</p>
+            </div>
+
+            <form id="login-form" onsubmit="event.preventDefault();">
+                <div class="input-group">
+                    <label for="cedula">Cédula de Identidad</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="cedula" maxlength="10" placeholder="Ej: 1712345678" autocomplete="off">
+                    </div>
+                    <span id="mensaje" class="mensaje-validacion"></span>
+                </div>
+
+                <button type="submit" class="btn-login" id="btn-submit" disabled>Continuar</button>
+            </form>
+
+        </div>
+    </main>
+
+    <!-- Enlace a la lógica JS (El archivo JS que ya creamos se queda IGUAL) -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
